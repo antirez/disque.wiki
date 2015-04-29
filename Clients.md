@@ -12,3 +12,6 @@ An aggregation of the various Disque clients and bindings out there -
 
 ## Ruby
 * https://github.com/soveran/disque-rb
+
+## Java
+* https://github.com/xetorthio/jedisque
