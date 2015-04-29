@@ -7,6 +7,7 @@ An aggregation of the various Disque clients and bindings out there -
 ## Go
 * https://github.com/dullgiulio/disquego
 * https://github.com/skidder/disque-go
+* https://github.com/EverythingMe/go-disque
 
 ## Ruby
 * https://github.com/soveran/disque-rb
