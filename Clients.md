@@ -3,6 +3,7 @@ An aggregation of the various Disque clients and bindings out there -
 ## Python
 * https://github.com/ybrs/pydisque
 * https://github.com/aallamaa/disquepy
+* https://github.com/ryansb/disq
 
 ## Go
 * https://github.com/dullgiulio/disquego
