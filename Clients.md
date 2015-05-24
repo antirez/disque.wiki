@@ -15,3 +15,6 @@ An aggregation of the various Disque clients and bindings out there -
 
 ## Java
 * https://github.com/xetorthio/jedisque
+
+## .NET
+* https://github.com/ziyasal/Disque.Net
